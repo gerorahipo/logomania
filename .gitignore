@@ -1,0 +1,10 @@
+# Vercel
+.vercel
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*.log
+
+# Dépendances éventuelles (aucune pour l'instant, app 100% statique)
+node_modules/

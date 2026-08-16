@@ -1,0 +1,15 @@
+{
+  "name": "LogoMania",
+  "short_name": "LogoMania",
+  "description": "Devine la marque à partir de son logo — marques ivoiriennes et internationales.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7ED",
+  "theme_color": "#F97316",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="#F97316"/>
+  <rect x="40" y="40" width="432" height="432" rx="84" fill="#FFF7ED"/>
+  <text x="256" y="300" font-family="Baloo 2, Arial Black, sans-serif" font-weight="800"
+        font-size="150" text-anchor="middle" fill="#EA580C">L<tspan fill="#16A34A">M</tspan></text>
+</svg>
